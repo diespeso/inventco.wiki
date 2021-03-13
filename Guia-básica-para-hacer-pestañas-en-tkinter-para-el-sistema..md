@@ -12,10 +12,26 @@ Instalar git en la computadora
 Configurar git
 Estudiar comandos basicos de git (clone, pull, push, commit, add, branch, checkout, etc.)
 
-# Para ejecutar el programa
+# Para ejecutar el programa y colaborar
 **Para ejecutarlo, primero instalar [PYTHON](https://www.python.org/)(marcar la casilla del instalador para que lo añada a path automáticamente)**
+
 **Luego iniciar sesión en su cuenta de github, e ir a [este mismo repositorio](https://github.com/diespeso/inventco)**
+
 **Dar click arriba a hacer fork**
+
+**Ahora que tienes un fork del repo en tu perfil, clona ese repo, ya sea descargandolo o copiando tu link y haciendo git clone (tu link) en tu pc con git bash**
+
+**Abre el directorio que se descargo en tu editor favorito**
+
+**Haz los cambios que gustes**
+
+**Haz pruebas y guarda tus cambios**
+
+**Abre git bash en la carpeta o cmd y corre git add * para registrar lo que quieres aportar**
+
+**Ahora corre git commit -m "aqui pon entre comillas un mensaje que diga que cambios hiciste, que implementaste, etc., trata de ser breve."**
+
+**Tus cambios estan guardados en tu pc, pero no en tu repo, entonces**
 
 # Crear el modulo 'motor'
 Recomiendo primero programar la funcionalidad y probarla en consola:
