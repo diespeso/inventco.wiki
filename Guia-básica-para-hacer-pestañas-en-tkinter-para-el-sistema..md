@@ -1,3 +1,8 @@
+Se presenta un tutorial de ejemplo para:
+* crear un modulo de funcionalidad
+* crear una pestaña gráfica
+* añadir la pestaña a la ventana principal
+
 # Antes que nada
 Antes que nada recomiendo instalar la ultima versión de python (marcar la casilla del instalador para que lo añada a path automáticamente).
 Instalar un editor de codigo (IDE), recomiendo visual studio, atom o sublime texts.
@@ -6,6 +11,11 @@ Estudiar como funciona github
 Instalar git en la computadora
 Configurar git
 Estudiar comandos basicos de git (clone, pull, push, commit, add, branch, checkout, etc.)
+
+# Para ejecutar el programa
+**Para ejecutarlo, primero instalar [PYTHON](https://www.python.org/)(marcar la casilla del instalador para que lo añada a path automáticamente)**
+**Luego iniciar sesión en su cuenta de github, e ir a [este mismo repositorio](https://github.com/diespeso/inventco)**
+**Dar click arriba a hacer fork**
 
 # Crear el modulo 'motor'
 Recomiendo primero programar la funcionalidad y probarla en consola:
