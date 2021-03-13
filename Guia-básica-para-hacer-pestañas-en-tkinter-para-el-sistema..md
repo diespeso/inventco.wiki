@@ -39,7 +39,9 @@ Estudiar comandos basicos de git (clone, pull, push, commit, add, branch, checko
 
 **Ahora corre git commit -m "aqui pon entre comillas un mensaje que diga que cambios hiciste, que implementaste, etc., trata de ser breve."**
 
-**Tus cambios estan guardados en tu pc, pero no en tu repo, entonces debes correr git push origin (aqui pon la branch, osea la rama, puede ser main/ master, etc) NOTA: TIENES QUE REGISTRAR TU BRANCH EN CASO DE QUE SEA NUEVA, CORRE git push --set-upstream origin (nombre de la rama), ESTO SOLO SE HACE UNA VEZ**
+**Tus cambios estan guardados en tu pc, pero no en tu repo, entonces debes correr git push origin (nombre de la branch) NOTA: TIENES QUE REGISTRAR TU BRANCH EN CASO DE QUE SEA NUEVA, CORRE git push --set-upstream origin (nombre de la rama), ESTO SOLO SE HACE UNA VEZ**
+
+**Si no es la primera vez que haces push con una branch nueva, entonces solo corre git push origin (nombre de la branch)**
 
 **Ahora tus cambios estan en github seguros en tu rama personal**
 
