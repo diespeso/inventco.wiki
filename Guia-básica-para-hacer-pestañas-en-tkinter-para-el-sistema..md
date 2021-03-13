@@ -17,11 +17,19 @@ Estudiar comandos basicos de git (clone, pull, push, commit, add, branch, checko
 
 **Luego iniciar sesión en su cuenta de github, e ir a [este mismo repositorio](https://github.com/diespeso/inventco)**
 
-**Dar click arriba a hacer fork**
-
-**Ahora que tienes un fork del repo en tu perfil, clona ese repo, ya sea descargandolo o copiando tu link y haciendo git clone (tu link) en tu pc con git bash**
+**Clona ese repo, ya sea descargandolo o copiando tu link y haciendo git clone (tu link) en tu pc con git bash**
 
 **Abre el directorio que se descargo en tu editor favorito**
+
+**haz una branch, osea una rama, esto es hacer una copia del repo dentro del mismo repo donde puedes experimentar sin afectar a main, osea sin poder dañar o afectar a los demas, se hace asi:**
+
+**git checkout -b implementar_simulacion**
+
+**revisa que ahora este en esa rama corriendo: git branch**
+
+**si quieres cambiar de rama corre: git branch (rama)**
+
+**una vez que estes en tu rama personal**
 
 **Haz los cambios que gustes**
 
@@ -31,7 +39,12 @@ Estudiar comandos basicos de git (clone, pull, push, commit, add, branch, checko
 
 **Ahora corre git commit -m "aqui pon entre comillas un mensaje que diga que cambios hiciste, que implementaste, etc., trata de ser breve."**
 
-**Tus cambios estan guardados en tu pc, pero no en tu repo, entonces**
+**Tus cambios estan guardados en tu pc, pero no en tu repo, entonces debes correr git push origin (aqui pon la branch, osea la rama, puede ser main/ master, etc) NOTA: TIENES QUE REGISTRAR TU BRANCH EN CASO DE QUE SEA NUEVA, CORRE git push --set-upstream origin (nombre de la rama), ESTO SOLO SE HACE UNA VEZ**
+
+**Ahora tus cambios estan en github seguros en tu rama personal**
+
+
+
 
 # Crear el modulo 'motor'
 Recomiendo primero programar la funcionalidad y probarla en consola:
